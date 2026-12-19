@@ -1,50 +1,38 @@
-<h1 align="center">Md Imran</h1>
+# Md Imran
 
-<p align="center">
-<strong>Reliability and infrastructure at scale.</strong>
-</p>
+### I make critical infrastructure boringly reliable, and now I'm doing the same for AI.
 
-<p align="center">
-CNCF Maintainer · Docker Captain · Creator of KubeSlice
-</p>
+**CNCF Maintainer · Docker Captain · Creator of KubeSlice · KubeCon Program Committee**
 
-<br/>
+---
 
-I build systems that stay up when it matters.
+For over a decade I've owned the systems that can't go down. I created **KubeSlice** and took it from a first commit to a CNCF project for multi-cluster Kubernetes networking. I've owned reliability for payment platforms serving millions of businesses, and shipped cloud products into air-gapped enterprises where "just restart it" is not an option.
 
-For the last decade I've worked on one problem in different forms: making
-complex infrastructure dependable. I wrote KubeSlice from scratch and grew it
-into a CNCF project trusted for secure multi-cluster Kubernetes networking.
-I've owned the reliability of payment systems serving millions of businesses,
-and taken cloud products into locked-down, air-gapped enterprises that can't
-afford a single failure.
+I lead from the architecture down to the 3am page. I build the system, the team that runs it, and the culture that keeps it honest.
 
-I work end to end. I'll architect a platform from a blank page, write the
-infrastructure that ships it, and lead the team that keeps it running at 3am.
+## Focus now
 
-What I'm focused on now is where reliability is going next: into how AI systems
-are operated, diagnosed, and trusted. As systems get more complex and more
-autonomous, dependability stops being the boring part and becomes the whole
-game.
+How AI systems are operated, diagnosed and *trusted* in production. **K8sMed**, my AI first responder for Kubernetes, is where I'm putting that into practice.
 
-### Selected work
+## How I think about reliability
 
-**[KubeSlice](https://github.com/kubeslice)** &nbsp;·&nbsp; CNCF project for secure
-multi-cluster Kubernetes networking. Wrote the early codebase, grew the platform
-and the team around it.
+- **Reliability is a product feature**, not an ops afterthought. Customers feel every minute of downtime.
+- **AI should earn trust in operations**, through evidence and clear reasoning, not blind automation.
 
-**[K8sToolbox](https://github.com/narmidm/K8sToolbox)** &nbsp;·&nbsp; A working
-toolkit for operating Kubernetes clusters.
+## Selected work
 
-**[k8s-pod-cpu-stressor](https://github.com/narmidm/k8s-pod-cpu-stressor)** &nbsp;·&nbsp;
-Lightweight tool for stress-testing pod CPU behavior under load.
+| Project | What it is |
+|---|---|
+| [**KubeSlice**](https://github.com/kubeslice) | Created it and grew the platform and team into a CNCF project for multi-cluster Kubernetes networking |
+| [**K8sMed**](https://github.com/K8sMed/K8sMed) | AI-powered first responder that diagnoses Kubernetes issues |
+| [**K8sToolbox**](https://github.com/narmidm/K8sToolbox) | Toolkit for operating and debugging Kubernetes clusters |
+| [**k8s-pod-cpu-stressor**](https://github.com/narmidm/k8s-pod-cpu-stressor) | Tests how pods behave under CPU pressure |
 
-### Beyond code
+## Community
 
-Program Committee Member, KubeCon + CloudNativeCon (India, Japan, China).
-I write about Kubernetes, cloud-native, and reliability on
-[Medium](https://medium.com/@narmidm) and [Dev.to](https://dev.to/narmidm).
+- **Program Committee**, KubeCon + CloudNativeCon (India, Japan, China)
+- Writing on Kubernetes, reliability and AI operations: [Medium](https://medium.com/@narmidm) · [Dev.to](https://dev.to/narmidm)
 
-### Reach me
+## Let's talk
 
-[LinkedIn](https://www.linkedin.com/in/narmidm/) &nbsp;·&nbsp; imranaec@outlook.com
+Reliability at scale, platform engineering, or AI in operations: [LinkedIn](https://linkedin.com/in/narmidm) · [X](https://x.com/that_imran)
